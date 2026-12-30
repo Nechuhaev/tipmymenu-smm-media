@@ -1,1 +1,5 @@
-# tipmymenu-smm-media
+# TipMyMenu — медіа для соцмереж
+
+Публічні картинки й відео постів TipMyMenu для Facebook, Instagram і TikTok. Соцмережі завантажують їх за прямим посиланням, тому репозиторій публічний.
+
+Розклад постів і код — у приватному репозиторії `menus` (`smm/schedule-YYYY-MM.json`, поле `media_base` вказує сюди).
